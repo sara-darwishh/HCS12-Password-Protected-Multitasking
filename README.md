@@ -5,7 +5,6 @@ An assembly program for the Freescale MC9S12DT256 microcontroller. It asks for a
 ![Task schedule over time](images/task-schedule.png)
 
 **Course:** COE 324 laboratory, Lebanese American University<br>
-**Team:** Ali Zein, Sara Darwish, Fatima Mrad
 
 ## What it does
 
